@@ -1,7 +1,7 @@
 [
     {
         "Name": "llvm-project",
-        "License":"Apache License v2.0 with LLVM Exceptions",
+        "License":"apache-2.0 with llvm exception",
         "License File":"LICENSE.TXT",
         "Version Number": "e435ad79c17b1888b34df88d6a30a094936e3836",
         "Owner": "liujixin@huawei.com",
