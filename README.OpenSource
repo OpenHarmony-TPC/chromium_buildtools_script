@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "llvm-project",
+        "License":"apache-2.0 with llvm exception",
+        "License File":"LICENSE",
+        "Version Number": "e435ad79c17b1888b34df88d6a30a094936e3836",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/clang/tools/clang-format.git@e435ad79c17b1888b34df88d6a30a094936e3836",
+        "Description": "Chromium 编译工具脚本"
+    }
+]
